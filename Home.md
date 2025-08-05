@@ -1,8 +1,14 @@
-# 🧠 Gitmit
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andev0x/gitmit/refs/heads/main/assets/p1.png" alt="Gitmit" width="600"/>
+
 
 [![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat&logo=go)](https://golang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Go Report Card](https://goreportcard.com/badge/github.com/andev0x/gitmit)](https://goreportcard.com/report/github.com/andev0x/gitmit)
+
+</div>
+
+# 🧠 Gitmit
 
 Gitmit is a lightweight CLI tool that analyzes your staged changes and suggests professional commit messages following the Conventional Commits format.
 
@@ -93,6 +99,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 **Made with ❤️ by the open source community**
 
 If you find Gitmit useful, please consider giving it a ⭐ on GitHub!
+
 
 
 -----------
