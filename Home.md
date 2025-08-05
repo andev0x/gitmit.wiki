@@ -8,25 +8,43 @@
 
 </div>
 
-# 🧠 Gitmit
+# 🧠 Welcome to Gitmit Wiki
 
-Gitmit is a lightweight CLI tool that analyzes your staged changes and suggests professional commit messages following the Conventional Commits format.
+Gitmit is a lightweight command-line tool that analyzes your staged Git changes and suggests professional, structured commit messages following the [Conventional Commits](https://www.conventionalcommits.org) specification.
 
-## 🔍 Why Gitmit?
+> ✨ Whether you're a solo developer or part of a team, Gitmit helps you commit with clarity, consistency, and confidence.
 
-Ever struggled to write a clear and concise commit message? Gitmit simplifies this process by analyzing your changes and suggesting commit messages that adhere to industry standards.
+---
 
-## ✨ Features
+## 📚 Table of Contents
 
-- **Smart Analysis**: Understands your changes using `git status` and `git diff`
-- **Conventional Commits**: Follows the standard format (e.g., `feat`, `fix`, `refactor`)
-- **Interactive Mode**: Customize or accept suggestions interactively
-- **Privacy First**: Operates entirely offline
-- **Cross-Platform**: Works on Linux, macOS, and Windows
+1. [Introduction](#introduction)
+2. [Installation](#installation)
+3. [Basic Usage](#basic-usage)
+4. [Interactive Mode](#interactive-mode)
+5. [Command Line Options](#command-line-options)
+6. [Advanced Features](#advanced-features)
+7. [Troubleshooting](#troubleshooting)
+8. [Development & Contributing](#development--contributing)
+9. [License & Credits](#license--credits)
 
-## 🚀 Installation
+---
 
-### Using Go Install
+## 🧭 Introduction
+
+**Gitmit** analyzes your Git staged changes and generates commit message suggestions that follow the **Conventional Commits** standard (e.g., `feat:`, `fix:`, `refactor:`).
+
+Key Benefits:
+
+- ✅ Eliminates writer’s block when committing
+- ✅ Enforces consistency across your commit history
+- ✅ Works entirely offline with privacy in mind
+
+---
+
+## ⚙️ Installation
+
+### Using Go
 ```bash
 go install github.com/andev0x/gitmit@latest
 ```
@@ -39,107 +57,106 @@ go build -o gitmit
 sudo mv gitmit /usr/local/bin/
 ```
 
-### Binary Releases
-Download pre-built binaries from the [releases page](https://github.com/andev0x/gitmit/releases).
+### Pre-built Binaries
 
-## 📖 Usage
+Visit the [Releases](https://github.com/andev0x/gitmit/releases) page to download binaries for Linux, macOS, and Windows.
 
-### Basic Usage
+---
+
+## 🚀 Basic Usage
+
+1. Stage your changes:
 ```bash
-# Stage your changes
 git add .
+```
 
-# Run gitmit
+2. Run Gitmit:
+```bash
 gitmit
 ```
 
-### Command Line Options
+3. Review the suggested commit message. You can accept, edit, or generate a new one interactively.
+
+---
+
+## 🧑‍💻 Interactive Mode
+
+Gitmit provides an **interactive interface** that allows you to:
+
+- Accept the suggested message
+- Edit it inline
+- Rerun analysis for alternate suggestions
+- Abort the commit if needed
+
+Explore the full interaction flow in the [Interactive Guide](../GUIDE.md#interactive-interface).
+
+---
+
+## 🛠️ Command Line Options
+
+| Option         | Description                            |
+|----------------|----------------------------------------|
+| `--help`       | Show help information                  |
+| `--version`    | Show the current version               |
+| `--dry-run`    | Preview the suggested commit message   |
+| `--verbose`    | Display full internal analysis details |
+
+Example:
 ```bash
-gitmit --help      # Show help message
-gitmit --version   # Show version number
-gitmit --dry-run   # Show suggestion without committing
-gitmit --verbose   # Show detailed analysis
+gitmit --dry-run --verbose
 ```
 
-## 🤝 Contributing
+---
 
-We welcome contributions! Please see the [Contributing Guide](CONTRIBUTING.md) for details.
+## 🧠 Advanced Features
 
-### Development Setup
+- 🔍 **Diff Analysis**: Parses your actual changes, not just filenames
+- 🧭 **Scope Detection**: Automatically infers affected scope/module
+- 📋 **Fallback Suggestions**: Provides general templates if context is unclear
+- 🧩 **Offline Mode**: All operations run locally for speed and privacy
+
+---
+
+## 🧩 Troubleshooting
+
+Having issues using Gitmit? Check out the [Troubleshooting Guide](../GUIDE.md#troubleshooting) to solve:
+
+- Missing suggestions
+- Incorrect diff analysis
+- Shell compatibility issues (e.g., zsh, fish)
+- Installation errors
+
+---
+
+## 🤝 Development & Contributing
+
+We welcome your contributions!
+
+### Local Development Setup
 ```bash
-# Clone the repository
 git clone https://github.com/andev0x/gitmit.git
 cd gitmit
-
-# Install dependencies
 go mod download
-
-# Run tests
 go test ./...
-
-# Build the project
 go build -o gitmit
-
-# Run locally
 ./gitmit --help
 ```
 
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Inspired by [Conventional Commits](https://www.conventionalcommits.org/)
-- Built with [Cobra CLI](https://github.com/spf13/cobra)
-- Colored output by [Fatih Color](https://github.com/fatih/color)
+Please refer to the [CONTRIBUTING.md](../CONTRIBUTING.md) for detailed guidelines on how to open issues, submit pull requests, or suggest features.
 
 ---
 
-**Made with ❤️ by the open source community**
+## 📄 License & Credits
 
-If you find Gitmit useful, please consider giving it a ⭐ on GitHub!
+Gitmit is open-sourced under the [MIT License](../LICENSE).
 
+### Built With
 
-
------------
-
-# Gitmit Wiki
-
-Welcome to the Gitmit Wiki! This space provides additional documentation and resources to help you understand and use Gitmit effectively.
-
-## 📖 Table of Contents
-
-1. [Overview](#overview)
-2. [Installation](#installation)
-3. [Usage](#usage)
-4. [Interactive Interface](#interactive-interface)
-5. [Troubleshooting](#troubleshooting)
-6. [Contributing](#contributing)
-7. [Advanced Features](#advanced-features)
-
-## Overview
-Gitmit is a CLI tool designed to simplify the process of writing commit messages. It analyzes your staged changes and suggests professional commit messages based on the Conventional Commits format.
-
-## Installation
-Refer to the [Installation Guide](../GUIDE.md#installation) for detailed instructions on installing Gitmit.
-
-## Usage
-Learn how to use Gitmit by following the [Usage Guide](../GUIDE.md#usage).
-
-## Interactive Interface
-Gitmit provides an interactive interface for customizing commit messages. See the [Interactive Interface Guide](../GUIDE.md#interactive-interface) for more details.
-
-## Troubleshooting
-Encountering issues? Check the [Troubleshooting Guide](../GUIDE.md#troubleshooting) for solutions to common problems.
-
-## Contributing
-Interested in contributing to Gitmit? Read the [Contributing Guide](../CONTRIBUTING.md) for guidelines and best practices.
-
-## Advanced Features
-Gitmit includes advanced features like scope detection, diff analysis, and commit type suggestions. Explore these features in the [Advanced Features Guide](../GUIDE.md#advanced-features).
+- [Cobra CLI](https://github.com/spf13/cobra) — CLI framework
+- [Fatih Color](https://github.com/fatih/color) — Colorful terminal output
+- [Conventional Commits](https://www.conventionalcommits.org) — Commit standard inspiration
 
 ---
 
-For more information, visit the [Gitmit GitHub Repository](https://github.com/andev0x/gitmit).
-
+> 🧡 **Made with love by the open source community**  
+> If you find Gitmit helpful, consider giving us a ⭐ on [GitHub](https://github.com/andev0x/gitmit)!
